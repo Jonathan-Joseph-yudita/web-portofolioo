@@ -170,7 +170,7 @@ export function BlogBlockRenderer({ data }: BlogBlockRendererProps) {
   if (blocks.length === 0) {
     return (
       <p className="py-6 text-sm italic text-[var(--text-muted)]">
-        Artikel ini belum memiliki isi blok. Klik &ldquo;Edit dengan Editor.js&rdquo; untuk mulai menulis.
+        This article does not contain any blocks yet. Select &ldquo;Edit in Editor.js&rdquo; to begin writing.
       </p>
     );
   }

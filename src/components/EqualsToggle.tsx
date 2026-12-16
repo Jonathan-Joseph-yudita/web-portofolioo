@@ -9,7 +9,7 @@ interface EqualsToggleProps {
 }
 
 /**
- * Tombol sidebar berbentuk tanda sama dengan (=) yang membuka Bar Blog Editor.js.
+ * Tombol sidebar berbentuk tanda sama dengan (=) yang membuka Blog.
  */
 export function EqualsToggle({ isOpen, onClick, postCount }: EqualsToggleProps) {
   return (
@@ -17,8 +17,8 @@ export function EqualsToggle({ isOpen, onClick, postCount }: EqualsToggleProps) 
       type="button"
       onClick={onClick}
       aria-expanded={isOpen}
-      aria-label={isOpen ? "Tutup sidebar blog" : "Buka sidebar blog (=)"}
-      title={isOpen ? "Tutup Sidebar Blog" : "Buka Bar Blog (Editor.js)"}
+      aria-label={isOpen ? "Close blog sidebar" : "Open blog sidebar (=)"}
+      title={isOpen ? "Close blog sidebar" : "Open blog"}
       className="group relative inline-flex items-center gap-3 rounded-full border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-3.5 py-2 text-sm font-medium text-[var(--text-primary)] shadow-sm transition-all duration-200 hover:border-emerald-500/60 hover:bg-[var(--bg-card)] focus:outline-none focus:ring-2 focus:ring-emerald-500/40 cursor-pointer"
     >
       {/* Ikon tanda sama dengan (=) yang beranimasi menjadi (×) saat terbuka */}

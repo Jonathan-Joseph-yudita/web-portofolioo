@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Jonathan Joseph — Portofolio Desain Visual & Bisnis",
+  title: "Jonathan Joseph Yudita Tampubolon",
   description:
-    "Website portofolio Jonathan Joseph yang berfokus pada desain visual dan bisnis, siap deploy di Vercel dengan sidebar Bar Blog Editor.js.",
+    "Portfolio of Jonathan Joseph Yudita Tampubolon, an Information Systems student at Institut Teknologi Kalimantan with interests in IT risk management, information security, and business intelligence.",
 };
 
 export default function RootLayout({
@@ -13,16 +13,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="id" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body className="antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+      <body className="antialiased selection:bg-emerald-700/20">
         {children}
       </body>
     </html>

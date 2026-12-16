@@ -85,7 +85,7 @@ export function EditorJsInstance({
           holder: holderId,
           readOnly,
           autofocus: !readOnly,
-          placeholder: "Mulai menulis cerita, catatan teknis, atau tekan '/' untuk memilih blok...",
+          placeholder: "Start writing a story or technical note, or type '/' to choose a block...",
           // eslint-disable-next-line @typescript-eslint/no-explicit-any
           data: initialDataRef.current as any,
           tools: {
@@ -93,7 +93,7 @@ export function EditorJsInstance({
               class: Header,
               inlineToolbar: true,
               config: {
-                placeholder: "Tulis judul bagian...",
+                placeholder: "Enter a section heading...",
                 levels: [1, 2, 3, 4],
                 defaultLevel: 2,
               },
@@ -109,14 +109,14 @@ export function EditorJsInstance({
               class: Quote,
               inlineToolbar: true,
               config: {
-                quotePlaceholder: "Tulis kutipan...",
-                captionPlaceholder: "Sumber atau penulis",
+                quotePlaceholder: "Enter a quotation...",
+                captionPlaceholder: "Source or author",
               },
             },
             code: {
               class: CodeTool,
               config: {
-                placeholder: "Tempel potongan kode di sini...",
+                placeholder: "Paste code here...",
               },
             },
             table: {
@@ -147,7 +147,7 @@ export function EditorJsInstance({
           instance.destroy();
         }
       } catch (err) {
-        console.error("Gagal memuat Editor.js:", err);
+        console.error("Failed to load Editor.js:", err);
         if (!cancelled) {
           setStatus("error");
         }
@@ -177,12 +177,12 @@ export function EditorJsInstance({
       {status === "loading" && (
         <div className="flex items-center gap-2 py-8 text-xs text-[var(--text-muted)]">
           <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
-          Memuat ruang tulis Editor.js...
+          Loading the Editor.js workspace...
         </div>
       )}
       {status === "error" && (
         <div className="rounded-lg border border-red-500/30 bg-red-500/10 p-3 text-xs text-red-300">
-          Gagal menginisialisasi Editor.js. Silakan muat ulang halaman.
+          Unable to initialize Editor.js. Please reload the page.
         </div>
       )}
       <div id={holderId} className={status === "loading" ? "opacity-0" : "opacity-100 transition-opacity"} />
